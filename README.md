@@ -10,3 +10,7 @@ a fun and sily cat website built with html and css and js.
 - Responsive design
 
 ## Pages
+- 'index.html' - home page
+- 'meme.html' - meme collection
+- 'gallery.html' - cat gallery
+- '404.html' - custom error page
