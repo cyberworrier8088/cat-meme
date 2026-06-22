@@ -27,4 +27,4 @@ the gallery contains a collection of funny cat GIFs and images.
 ## license
 this project is licensed under the MIT license.
 
-Thankyou
+Thankyouuuuuuuuuuuuuuuu
